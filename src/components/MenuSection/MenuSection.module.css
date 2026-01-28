@@ -1,0 +1,139 @@
+.section {
+  padding: 80px 0;
+  background-color: var(--background);
+}
+
+.loading {
+  text-align: center;
+  padding: 50px;
+  color: var(--text-muted);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.subtitle {
+  color: var(--accent);
+  font-size: 1.5rem;
+}
+
+.title {
+  color: var(--accent);
+  font-size: 3rem;
+  text-transform: uppercase;
+  margin: 10px 0;
+}
+
+.intro {
+  color: var(--text-muted);
+}
+
+/* Tabs (Filtros) */
+.tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 60px;
+}
+
+.tabButton {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.tabButton:hover,
+.tabButton.active {
+  border-color: var(--accent);
+  background-color: var(--accent);
+  color: #000;
+  font-weight: 700;
+}
+
+/* Lista Zig Zag */
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.itemCard {
+  display: flex;
+  min-height: 400px; /* Altura considerável para destaque */
+}
+
+/* Em telas menores, empilha */
+@media (max-width: 768px) {
+  .itemCard {
+    flex-direction: column;
+    min-height: auto;
+  }
+}
+
+.imageWrapper {
+  flex: 1;
+  position: relative;
+  min-height: 300px;
+}
+
+.infoWrapper {
+  flex: 1;
+  background-color: #1a1a1a; /* Fundo cinza chumbo */
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start; /* Alinhamento à esquerda padrão */
+}
+
+/* Inversão (Zig Zag) */
+.reverse {
+  flex-direction: row-reverse;
+}
+
+@media (max-width: 768px) {
+  .reverse {
+    flex-direction: column;
+  }
+}
+
+.itemTitle {
+  color: var(--accent);
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.itemDesc {
+  color: #ccc;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  max-width: 400px;
+}
+
+.itemPrice {
+  font-size: 2.5rem;
+  color: var(--accent);
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.orderLabel {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #fff;
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 2px;
+  cursor: pointer;
+}

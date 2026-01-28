@@ -1,0 +1,83 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #121212;
+  color: #fff;
+}
+
+.loginBox {
+  background: #1e1e1e;
+  padding: 40px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.title {
+  font-family: "Playfair Display", serif;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #888;
+  margin-bottom: 30px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inputGroup {
+  text-align: left;
+}
+
+.inputGroup label {
+  display: block;
+  font-size: 0.85rem;
+  color: #ccc;
+  margin-bottom: 5px;
+  margin-left: 2px;
+}
+
+.inputGroup input {
+  width: 100%;
+  padding: 12px;
+  background: #2a2a2a;
+  border: 1px solid #333;
+  border-radius: 6px;
+  color: #fff;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.inputGroup input:focus {
+  border-color: var(--accent);
+}
+
+.error {
+  color: #ff4444;
+  font-size: 0.9rem;
+}
+
+.button {
+  background: var(--accent);
+  color: #000;
+  border: none;
+  padding: 14px;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.button:hover {
+  background: var(--secondary);
+}

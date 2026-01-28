@@ -1,0 +1,64 @@
+.section {
+  padding: 80px 0;
+  background-color: var(--background);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+}
+
+.bannerWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  height: 400px; /* Altura fixa elegante */
+  border-radius: 20px; /* Bordas arredondadas para diferenciar */
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.image {
+  transition: transform 0.5s ease;
+}
+
+.bannerWrapper:hover .image {
+  transform: scale(1.05); /* Zoom suave no hover */
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 40px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.promoTitle {
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  color: var(--accent);
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.promoText {
+  color: #fff;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .bannerWrapper {
+    height: 250px;
+  }
+
+  .promoTitle {
+    font-size: 1.8rem;
+  }
+}

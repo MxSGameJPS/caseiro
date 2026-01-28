@@ -1,0 +1,62 @@
+.section {
+  padding: 100px 0;
+  background-color: var(--surface); /* Fundo um pouco mais claro que o body */
+  background-image:
+    linear-gradient(rgba(18, 18, 18, 0.95), rgba(18, 18, 18, 0.95));
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.subtitle {
+  color: var(--accent);
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: -10px;
+}
+
+.title {
+  color: #fff;
+  font-size: 3rem;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  position: relative;
+  display: inline-block;
+}
+
+/* Linhas decorativas ao lado do título (igual Figma) */
+.title::after,
+.title::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 60px;
+  height: 1px;
+  background-color: var(--accent);
+}
+
+.title::before {
+  right: 100%;
+  margin-right: 20px;
+}
+
+.title::after {
+  left: 100%;
+  margin-left: 20px;
+}
+
+.intro {
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}

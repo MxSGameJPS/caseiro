@@ -1,0 +1,91 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  background-color: #121212;
+  color: #fff;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 100px; /* Largura reduzida para só icones */
+  background-color: #1f1d2b; /* Cor específica do Jaeger Resto */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 0 16px 16px 0; /* Arredondado estilo app */
+}
+
+.brand {
+  margin-bottom: 40px;
+  background: rgba(235, 150, 106, 0.2);
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.brandIcon {
+  font-size: 1.5rem;
+  color: #ea7c69; /* Cor laranja tema */
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex-grow: 1;
+  width: 100%;
+  align-items: center;
+}
+
+.navItem {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #ea7c69;
+  position: relative;
+  background: transparent;
+}
+
+/* Estado Ativo (mockado na home por enquanto) */
+.active {
+  background-color: #252836;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  color: #fff;
+}
+
+.active .icon {
+  background: #ea7c69;
+  padding: 8px;
+  border-radius: 8px;
+  color: #fff;
+  box-shadow: 0px 8px 24px rgba(234, 124, 105, 0.32);
+}
+
+.navItem:hover:not(.active) {
+  background-color: #252836;
+}
+
+.icon {
+  font-size: 1.2rem;
+}
+
+.tooltip {
+  display: none; /* Simplificando visual */
+}
+
+.logout {
+  margin-top: auto;
+}
+
+.main {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 20px;
+  background-color: #252836; /* Fundo do conteúdo */
+}
